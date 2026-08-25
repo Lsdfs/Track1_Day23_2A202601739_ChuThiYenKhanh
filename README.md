@@ -6,7 +6,9 @@
 
 ## Metrics Pack
 
-Xem bài làm đầy đủ tại [metrics-pack.md](metrics-pack.md).`n`nBản công khai: [Metrics Pack trên GitHub](https://github.com/Lsdfs/Track1_Day23_2A202601739_ChuThiYenKhanh/blob/master/metrics-pack.md).
+Xem bài làm đầy đủ tại [metrics-pack.md](metrics-pack.md).
+
+Bản công khai: [Metrics Pack trên GitHub](https://github.com/Lsdfs/Track1_Day23_2A202601739_ChuThiYenKhanh/blob/master/metrics-pack.md).
 
 ## Trạng thái
 
